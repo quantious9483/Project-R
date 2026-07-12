@@ -218,14 +218,32 @@ local Animations = {
 			["Looped"] = true;
 			["AnimationSpeed"] = 5;
 		}; 
+
 		["BIBLICALLY ACCURATE ANGEL"] = {
-			["ID"] = "rbxassetid://101388085585160";
+			["ID"] = "rbxassetid://72546263602548";
 			["TimePos"] = 0;
 			["ToTimePos"] = nil;
 			["FullAnimation"] = true;
 			["Looped"] = true;
-			["AnimationSpeed"] = 2;
+			["AnimationSpeed"] = 1;
 		}; 
+		["CALIFORNIA GIRL"] = {
+			["ID"] = "rbxassetid://76389296606994";
+			["TimePos"] = 0;
+			["ToTimePos"] = nil;
+			["FullAnimation"] = true;
+			["Looped"] = true;
+			["AnimationSpeed"] = 1;
+		}; 
+		["SEA LION?"] = {
+			["ID"] = "rbxassetid://78840855495523";
+			["TimePos"] = 0;
+			["ToTimePos"] = nil;
+			["FullAnimation"] = true;
+			["Looped"] = true;
+			["AnimationSpeed"] = 1;
+		}; 
+
 		["HAIDILAO DANCE"] = {
 			["ID"] = "rbxassetid://137581268977122";
 			["TimePos"] = 0;
