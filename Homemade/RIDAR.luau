@@ -495,8 +495,9 @@ local function NBSJMTZ_fake_script() -- ScreenGui.LocalScript
 		end
 		CurrentWalkSpeed = tonumber(character.Humanoid.WalkSpeed) or CurrentWalkSpeed
 
-		for i = 1, 12 do
-			local y = math.abs(i/7 - 1)
+		local Linesss = 8
+		for i = 1, Linesss+Linesss do
+			local y = math.abs(i/Linesss)
 			Line.Position = UDim2.new(0,0,y,0)
 			task.wait()
 		end
@@ -510,7 +511,7 @@ local function NBSJMTZ_fake_script() -- ScreenGui.LocalScript
 			end
 			Info.Text = string.format("[%s, %s, %s]   %sH",math.round(xx),math.round(yy),math.round(zz),LIGHT.TimeOfDay)
 		end)
-		if character == nil and not character:FindFirstChild("HumanoidRootPart") then
+		if character == nil or not character:FindFirstChild("HumanoidRootPart") then
 			print("ERR")
 			continue
 		end
