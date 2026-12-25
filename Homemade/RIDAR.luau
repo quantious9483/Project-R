@@ -250,6 +250,9 @@ local function NBSJMTZ_fake_script() -- ScreenGui.LocalScript
 	local ClearEveryTwentyInterval = 0
 
 	RUN.RenderStepped:Connect(function()
+		if not Audio:FindFirstChild("ButtonPressed") then
+			return
+		end
 		if HoldingDownList[Enum.KeyCode.LeftAlt] and HoldingDownList[Enum.KeyCode.LeftShift] and HoldingDownList[Enum.KeyCode.D] then
 			if DoneKeybindList["Debug1"] then
 				return
