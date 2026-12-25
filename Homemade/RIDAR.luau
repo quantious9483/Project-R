@@ -507,7 +507,7 @@ local function NBSJMTZ_fake_script() -- ScreenGui.LocalScript
 			end
 			Info.Text = string.format("[%s, %s, %s]   %sH",math.round(xx),math.round(yy),math.round(zz),LIGHT.TimeOfDay)
 		end)
-		if character ~= nil and not character:FindFirstChild("HumanoidRootPart") then
+		if character == nil and not character:FindFirstChild("HumanoidRootPart") then
 			print("ERR")
 			continue
 		end
